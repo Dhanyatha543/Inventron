@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Try / Catch Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Try / Catch Demo</h1>
+
+    <p>Enter a JSON string below, then click <strong>Parse</strong>. If the JSON is invalid, the error will be caught and displayed.</p>
+
+    <textarea id="jsonInput" placeholder="{\"name\": \"Alice\", \"age\": 25}" rows="7"></textarea>
+
+    <div class="controls">
+      <button id="parseBtn">Parse</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </div>
+
+    <div id="output" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

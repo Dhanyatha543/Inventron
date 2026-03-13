@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1 class="title">Create an Account</h1>
+
+      <form id="registrationForm" novalidate>
+        <label>
+          Full Name
+          <input type="text" name="fullName" required minlength="2" placeholder="Jane Doe" />
+        </label>
+
+        <label>
+          Email Address
+          <input type="email" name="email" required placeholder="you@example.com" />
+        </label>
+
+        <label class="field">
+          Password
+          <div class="field-with-addon">
+            <input id="password" type="password" name="password" required minlength="6" placeholder="••••••••" />
+            <button type="button" class="toggle-password" aria-label="Show password">Show</button>
+          </div>
+          <div class="field-hint" id="passwordStrength">Strength: <span>—</span></div>
+        </label>
+
+        <label class="field">
+          Confirm Password
+          <input id="confirmPassword" type="password" name="confirmPassword" required minlength="6" placeholder="••••••••" />
+          <div class="field-hint" id="passwordMatch">Passwords must match.</div>
+        </label>
+
+        <label class="checkbox">
+          <input type="checkbox" name="terms" required />
+          <span>I agree to the <a href="#">Terms &amp; Conditions</a></span>
+        </label>
+
+        <button type="submit" class="btn">Register</button>
+
+        <div id="message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
